@@ -1,0 +1,4 @@
+killed running mysqld
+renamed data -> data_corrupt_20260531_065614
+restored fresh data from backup
+ibdata1 present: True

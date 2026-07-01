@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "live": {
+      "ambulances": {
+        ".indexOn": ["tenant_id"],
+        "$ambulanceId": {
+          ".read": "auth != null",
+          ".write": "auth != null && (auth.token.role === 'driver' || auth.token.role === 'hospital_admin' || auth.token.role === 'hospital_sysadmin' || auth.token.role === 'fleet_manager' || auth.token.role === 'super_admin')"
+        }
+      },
+      "requests": {
+        "$requestId": {
+          ".read": "auth != null && (auth.token.role === 'driver' || auth.token.role === 'hospital_admin' || auth.token.role === 'hospital_sysadmin' || auth.token.role === 'fleet_manager' || auth.token.role === 'super_admin' || root.child('live/requests').child($requestId).child('clientId').val() === auth.uid)",
+          ".write": false
+        }
+      }
+    },
+    "$other": {
+      ".read": false,
+      ".write": false
+    }
+  }
+}

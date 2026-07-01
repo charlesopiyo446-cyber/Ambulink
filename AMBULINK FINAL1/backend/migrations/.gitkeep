@@ -1,0 +1,15 @@
+# Database Migrations
+
+This directory contains database migration files for the AMBULINK system.
+
+## Migration Files (To be created):
+1. 001_create_tenants.js
+2. 002_create_users.js
+3. 003_create_ambulances.js
+4. 004_create_dispatch_requests.js
+5. 005_create_dispatch_assignments.js
+6. 006_create_audit_log.js
+7. 007_create_supporting_tables.js
+8. 008_create_maintenance_records.js
+9. 009_create_feedback_notifications.js
+10. 010_create_views_and_events.js

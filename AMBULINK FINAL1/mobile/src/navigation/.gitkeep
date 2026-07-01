@@ -1,0 +1,12 @@
+# Navigation
+
+React Navigation setup for AMBULINK mobile app.
+
+## Files to create:
+- AppNavigator.tsx
+- AuthNavigator.tsx
+- RoleNavigator.tsx
+- ClientNavigator.tsx
+- DriverNavigator.tsx
+- AdminNavigator.tsx
+- FleetNavigator.tsx

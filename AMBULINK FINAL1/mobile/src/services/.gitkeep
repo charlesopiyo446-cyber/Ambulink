@@ -1,0 +1,10 @@
+# Services
+
+Service layer for AMBULINK mobile app.
+
+## Services to create:
+- api.ts
+- gpsService.ts
+- firebaseService.ts
+- offlineService.ts
+- fcmService.ts

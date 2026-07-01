@@ -1,0 +1,54 @@
+buildscript {
+    ext {
+        buildToolsVersion = "36.1.0"
+        minSdkVersion = 23
+        compileSdkVersion = 36
+        targetSdkVersion = 34
+        ndkVersion = "25.1.8937393"
+        kotlinVersion = "1.9.0"
+
+        // Force location-specific GMS version (avoids
+        // IncompatibleClassChangeError: FusedLocationProviderClient class→interface)
+        playServicesLocationVersion = "21.3.0"
+        googlePlayServicesMapsVersion = "19.1.0"
+        googlePlayServicesBaseVersion = "18.5.0"
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle:8.2.1")
+        classpath("com.facebook.react:react-native-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlinVersion")
+        classpath("com.google.gms:google-services:4.4.0")
+        classpath("com.google.firebase:firebase-crashlytics-gradle:2.9.9")
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"
+
+allprojects {
+    repositories {
+        maven {
+            url("$rootDir/../node_modules/react-native/android")
+        }
+        maven {
+            url("$rootDir/../node_modules/jsc-android/dist")
+        }
+        google()
+        mavenCentral()
+    }
+
+    buildDir = new File("C:/Users/SAMUEL/ambulink-build/modules/${project.name}")
+
+    configurations.all {
+        resolutionStrategy {
+            force 'com.google.android.gms:play-services-location:21.3.0'
+            // Pin androidx.core to a version compatible with AGP 8.2.1
+            // (transitive deps can pull in 1.16.0 which requires AGP 8.6.0+)
+            force 'androidx.core:core:1.13.1'
+            force 'androidx.core:core-ktx:1.13.1'
+        }
+    }
+}

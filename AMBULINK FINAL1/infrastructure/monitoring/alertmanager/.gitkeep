@@ -1,0 +1,6 @@
+# Alertmanager Configuration
+
+Alert routing and notification configurations.
+
+## Files:
+- alertmanager.yml

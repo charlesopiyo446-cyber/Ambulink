@@ -1,0 +1,9 @@
+# Database Seeds
+
+This directory contains seed data files for the AMBULINK system.
+
+## Seed Files (To be created):
+1. 001_tenants.js
+2. 002_users.js
+3. 003_ambulances.js
+4. 004_system_config.js

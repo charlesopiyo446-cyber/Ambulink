@@ -1,0 +1,14 @@
+# API Documentation
+
+Complete API documentation for AMBULINK system.
+
+## Documentation Files:
+- authentication.md
+- requests.md
+- location.md
+- ambulances.md
+- users.md
+- tenants.md
+- reports.md
+- payments.md
+- ussd.md

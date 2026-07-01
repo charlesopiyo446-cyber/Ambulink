@@ -1,0 +1,17 @@
+# Components
+
+Reusable UI components for AMBULINK mobile app.
+
+## Components to create:
+- SOSButton.tsx
+- MapView.tsx
+- AmbulanceMarker.tsx
+- RequestCard.tsx
+- StatusBadge.tsx
+- LoadingSpinner.tsx
+- ErrorBoundary.tsx
+- OfflineIndicator.tsx
+- CountdownTimer.tsx
+- DriverInfoCard.tsx
+- FilterControls.tsx
+- EmptyState.tsx

@@ -1,0 +1,6 @@
+{
+  "database": {
+    "project": "ambulink-71434",
+    "rules": "database.rules.json"
+  }
+}

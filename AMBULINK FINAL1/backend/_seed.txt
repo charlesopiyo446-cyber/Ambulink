@@ -1,0 +1,7 @@
+  ✓ seeded 001_tenants.sql
+  ✓ seeded 002_users.sql
+  ✓ seeded 003_ambulances.sql
+  ✓ seeded 004_system_config.sql
+
+✅ Seeding complete. Test login password: Password123!
+EXIT=0

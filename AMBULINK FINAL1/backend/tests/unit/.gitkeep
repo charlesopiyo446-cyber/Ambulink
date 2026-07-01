@@ -1,0 +1,10 @@
+# Unit Tests
+
+This directory contains unit tests for individual functions and modules.
+
+## Test Files (To be created):
+1. haversine.test.js
+2. gpsValidator.test.js
+3. fareCalculator.test.js
+4. phoneFormatter.test.js
+5. encryptionService.test.js

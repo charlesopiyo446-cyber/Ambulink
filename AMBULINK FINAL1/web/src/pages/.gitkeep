@@ -1,0 +1,12 @@
+# Pages
+
+All page components for AMBULINK web dashboard.
+
+## Directories:
+- auth/ (2 pages)
+- dashboard/ (3 pages)
+- requests/ (3 pages)
+- fleet/ (4 pages)
+- users/ (3 pages)
+- reports/ (3 pages)
+- settings/ (3 pages)

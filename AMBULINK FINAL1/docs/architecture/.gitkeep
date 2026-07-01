@@ -1,0 +1,9 @@
+# Architecture Documentation
+
+System architecture documentation for AMBULINK.
+
+## Documentation Files:
+- system-design.md
+- database-schema.md
+- api-design.md
+- security.md

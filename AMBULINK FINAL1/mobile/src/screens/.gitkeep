@@ -1,0 +1,11 @@
+# Screens
+
+All screen components for AMBULINK mobile app.
+
+## Directories:
+- auth/ (5 screens)
+- client/ (5 screens)
+- driver/ (6 screens)
+- admin/ (6 screens)
+- fleet/ (3 screens)
+- common/ (3 screens)

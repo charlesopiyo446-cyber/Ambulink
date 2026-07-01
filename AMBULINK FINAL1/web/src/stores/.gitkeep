@@ -1,0 +1,9 @@
+# Zustand Stores
+
+State management stores for AMBULINK web dashboard.
+
+## Stores to create:
+- authStore.ts
+- requestsStore.ts
+- fleetStore.ts
+- uiStore.ts

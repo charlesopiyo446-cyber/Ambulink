@@ -1,0 +1,6 @@
+# Load Tests
+
+This directory contains load testing scenarios using k6.
+
+## Test Files (To be created):
+1. k6-scenarios.js

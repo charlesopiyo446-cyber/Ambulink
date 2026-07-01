@@ -1,0 +1,7 @@
+# Utilities
+
+Utility functions for AMBULINK web dashboard.
+
+## Utils to create:
+- helpers.ts
+- constants.ts

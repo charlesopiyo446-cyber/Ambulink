@@ -1,0 +1,20 @@
+# Android Native Code
+
+Android native implementation for AMBULINK.
+
+## Structure:
+- app/src/main/java/com/ambulink/
+  - MainActivity.java
+  - MainApplication.java
+  - ForegroundService.java
+  - modules/
+    - ForegroundServiceModule.java
+    - GPSModule.java
+    - SQLiteModule.java
+- app/src/main/res/
+  - layout/
+  - values/
+  - drawable/
+  - raw/
+- AndroidManifest.xml
+- build.gradle

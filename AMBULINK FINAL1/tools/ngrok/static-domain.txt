@@ -1,0 +1,19 @@
+# AMBULINK ngrok STATIC (restart-proof) domain.
+#
+# Paste your free static domain on a line below (one line, no https://).
+# Get it at:  https://dashboard.ngrok.com  ->  Domains  ->  (your free domain)
+# It looks like:   slug-words-here.ngrok-free.app
+#
+# While this file has only comments, the tunnel uses a RANDOM domain that changes
+# on every restart. Once you add your static domain here, start-tunnel.ps1 binds
+# that same URL every time — restart-proof — and you only bake it into
+# mobile/.env (NGROK_URL) once.
+#
+# Example (uncomment + replace):
+# your-static-slug.ngrok-free.app
+
+# ── ACTIVE STATIC DOMAIN (this account's reserved free domain) ────────────────
+# Binding this SAME domain on every start makes the public backend URL
+# restart-proof, so connectivity is never lost when a tunnel is (re)started.
+# It matches mobile/.env -> NGROK_URL, so a rebuilt APK keeps working unchanged.
+strudel-imprison-squiggly.ngrok-free.dev

@@ -1,0 +1,9 @@
+# Utilities
+
+Utility functions for AMBULINK mobile app.
+
+## Utils to create:
+- constants.ts
+- validators.ts
+- formatters.ts
+- storage.ts

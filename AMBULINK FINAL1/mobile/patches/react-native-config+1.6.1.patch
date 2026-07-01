@@ -1,0 +1,27 @@
+﻿diff --git a/node_modules/react-native-config/index.js b/node_modules/react-native-config/index.js
+index 1234567..abcdefg 100644
+--- a/node_modules/react-native-config/index.js
++++ b/node_modules/react-native-config/index.js
+@@ -1,4 +1,21 @@
+ "use strict";
+ 
+-export const Config =
+-  require("./codegen/NativeConfigModule").default.getConfig().config;
+-export default Config;
++import { NativeModules } from 'react-native';
++
++// react-native-config 1.6.1 ships a TurboModule-only index that crashes on old
++// architecture because TurboModuleRegistry.get("RNCConfigModule") returns null.
++// Fall back to NativeModules for old-arch builds (newArchEnabled=false).
++const turboModule = require("./codegen/NativeConfigModule").default;
++
++let Config = {};
++if (turboModule) {
++  Config = turboModule.getConfig().config;
++} else if (NativeModules.RNCConfigModule) {
++  const raw = NativeModules.RNCConfigModule.getConfig();
++  Config = (raw && raw.config) ? raw.config : (raw || {});
++}
++
++export { Config };
++export default Config;

@@ -1,0 +1,8 @@
+# Components
+
+Reusable UI components for AMBULINK web dashboard.
+
+## Directories:
+- layout/ (3 components)
+- common/ (5 components)
+- features/ (4 components)

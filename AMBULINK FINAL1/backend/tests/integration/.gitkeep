@@ -1,0 +1,10 @@
+# Integration Tests
+
+This directory contains integration tests for API endpoints and services.
+
+## Test Files (To be created):
+1. auth.test.js
+2. requests.test.js
+3. location.test.js
+4. dispatch.test.js
+5. payments.test.js

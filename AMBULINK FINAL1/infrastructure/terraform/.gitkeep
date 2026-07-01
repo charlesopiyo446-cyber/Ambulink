@@ -1,0 +1,12 @@
+# Terraform Infrastructure as Code
+
+Terraform configurations for cloud infrastructure.
+
+## Files:
+- main.tf
+- variables.tf
+- outputs.tf
+- modules/
+  - vpc/
+  - rds/
+  - elasticache/

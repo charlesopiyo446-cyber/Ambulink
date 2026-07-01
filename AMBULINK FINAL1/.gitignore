@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/logs/*.log
+backend/coverage/
+
+# Mobile
+mobile/android/app/build/
+mobile/android/.gradle/
+mobile/ios/build/
+mobile/.expo/
+
+# Web
+web/dist/
+web/.vite/
+
+# Database
+*.sql
+*.db
+*.sqlite
+
+# Docker
+docker-compose.override.yml
+
+# Terraform
+infrastructure/terraform/.terraform/
+infrastructure/terraform/*.tfstate
+infrastructure/terraform/*.tfstate.backup
+
+# Temporary files
+*.tmp
+*.temp

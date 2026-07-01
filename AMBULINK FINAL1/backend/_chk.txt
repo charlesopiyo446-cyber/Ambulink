@@ -1,0 +1,5 @@
+backup_dir_exists=True
+backup_has_ibdata1=True
+data_dir_exists=True
+ambulink_folder_in_data=True
+user_db_folders=ambulink,ambulink_db,ambulink_dev,dukawaa,dukawaa_retail,ims_uganda,kumalo_restaurant,students

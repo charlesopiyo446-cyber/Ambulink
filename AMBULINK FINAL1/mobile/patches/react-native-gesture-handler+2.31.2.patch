@@ -1,0 +1,28 @@
+diff --git a/node_modules/react-native-gesture-handler/android/paper/src/main/java/com/facebook/react/uimanager/ViewManagerWithGeneratedInterface.java b/node_modules/react-native-gesture-handler/android/paper/src/main/java/com/facebook/react/uimanager/ViewManagerWithGeneratedInterface.java
+new file mode 100644
+index 0000000..163e41b
+--- /dev/null
++++ b/node_modules/react-native-gesture-handler/android/paper/src/main/java/com/facebook/react/uimanager/ViewManagerWithGeneratedInterface.java
+@@ -0,0 +1,5 @@
++package com.facebook.react.uimanager;
++
++/** Stub added for RN 0.74 compatibility — present natively in RN 0.75+. */
++public interface ViewManagerWithGeneratedInterface {
++}
+diff --git a/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.kt b/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.kt
+index e4114c4..4d807ed 100644
+--- a/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.kt
++++ b/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.kt
+@@ -214,7 +214,11 @@ class RNGestureHandlerButtonViewManager :
+ 
+     var exclusive = true
+ 
+-    override var pointerEvents: PointerEvents = PointerEvents.AUTO
++    @get:JvmName("pointerEventsGetter")
++    @set:JvmName("pointerEventsSetter")
++    var pointerEvents: PointerEvents = PointerEvents.AUTO
++
++    override fun getPointerEvents(): PointerEvents = pointerEvents
+ 
+     private var buttonBackgroundColor = Color.TRANSPARENT
+     private var needBackgroundUpdate = false

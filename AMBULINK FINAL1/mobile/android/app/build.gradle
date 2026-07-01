@@ -1,0 +1,121 @@
+buildDir = "C:/ambulink-build/app"
+
+apply plugin: "com.android.application"
+apply plugin: "com.facebook.react"
+apply plugin: "com.google.gms.google-services"
+apply plugin: "com.google.firebase.crashlytics"
+apply from: "../../node_modules/react-native-config/android/dotenv.gradle"
+
+react {
+    /* Folders */
+    root = file("../../")
+    reactNativeDir = file("../../node_modules/react-native")
+
+    /* Variants */
+    debuggableVariants = []
+}
+
+// Disabled: R8 full-mode shrinking fails on a missing androidx.exifinterface
+// class referenced by Fresco. For internal/dev distribution we ship an
+// unminified (larger but reliable, self-contained Hermes) release APK.
+def enableProguardInReleaseBuilds = false
+def jscFlavor = 'org.webkit:android-jsc:+'
+
+android {
+    buildToolsVersion rootProject.ext.buildToolsVersion
+    compileSdk rootProject.ext.compileSdkVersion
+
+    namespace "com.ambulink"
+
+    defaultConfig {
+        applicationId "com.ambulink"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 1
+        versionName "1.0.0"
+
+        // Package native libraries ONLY for real-phone ARM ABIs. This actually
+        // strips the x86/x86_64 (+ legacy armeabi) .so files that third-party deps
+        // bundle — which reactNativeArchitectures alone does NOT remove — cutting the
+        // APK from ~63 MB down to ~40 MB so it shares easily over Xender/Bluetooth,
+        // while still installing on every real 32-bit and 64-bit Android phone.
+        ndk {
+            abiFilters "armeabi-v7a", "arm64-v8a"
+        }
+
+        manifestPlaceholders = [
+            GOOGLE_MAPS_API_KEY: project.findProperty("GOOGLE_MAPS_API_KEY") ?: ""
+        ]
+    }
+
+    signingConfigs {
+        debug {
+            storeFile file('debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+        release {
+            if (project.hasProperty('AMBULINK_UPLOAD_STORE_FILE')) {
+                storeFile file(AMBULINK_UPLOAD_STORE_FILE)
+                storePassword AMBULINK_UPLOAD_STORE_PASSWORD
+                keyAlias AMBULINK_UPLOAD_KEY_ALIAS
+                keyPassword AMBULINK_UPLOAD_KEY_PASSWORD
+            } else {
+                // No upload keystore configured — fall back to the debug keystore so
+                // `assembleRelease` still produces a self-contained, installable APK
+                // (JS bundled via Hermes) for internal/dev distribution on devices.
+                storeFile file('debug.keystore')
+                storePassword 'android'
+                keyAlias 'androiddebugkey'
+                keyPassword 'android'
+            }
+            // Enable BOTH signature schemes so the APK installs on older devices
+            // (Android 6/7 require the v1/JAR signature) as well as modern ones.
+            enableV1Signing true
+            enableV2Signing true
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+        }
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled enableProguardInReleaseBuilds
+            proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: "libs", include: ["*.jar"])
+
+    // React Native
+    implementation("com.facebook.react:react-android")
+
+    // Hermes
+    if (hermesEnabled.toBoolean()) {
+        implementation("com.facebook.react:hermes-android")
+    } else {
+        implementation jscFlavor
+    }
+
+    // Google Play Services
+    implementation 'com.google.android.gms:play-services-location:21.3.0'
+    implementation 'com.google.android.gms:play-services-maps:19.1.0'
+
+    // Firebase
+    implementation platform('com.google.firebase:firebase-bom:32.7.0')
+    implementation 'com.google.firebase:firebase-messaging'
+    implementation 'com.google.firebase:firebase-database'
+    implementation 'com.google.firebase:firebase-crashlytics'
+
+    // AndroidX
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.core:core-ktx:1.12.0'
+}
+
+apply from: file("../../node_modules/@react-native-community/cli-platform-android/native_modules.gradle"); applyNativeModulesAppBuildGradle(project)
+apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"

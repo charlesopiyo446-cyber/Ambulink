@@ -1,0 +1,8 @@
+# Services
+
+Service layer for AMBULINK web dashboard.
+
+## Services to create:
+- api.ts
+- websocket.ts
+- firebase.ts

@@ -1,0 +1,93 @@
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:2329:18: warning: the variable "DebuggerInternal" was not declared in function "__shouldPauseOnThrow"
+          typeof DebuggerInternal !== 'undefined' &&
+                 ^~~~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:5562:31: warning: the variable "nativeFabricUIManager" was not declared in anonymous function " 194#"
+  var _nativeFabricUIManage = nativeFabricUIManager,
+                              ^~~~~~~~~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:10220:30: warning: the variable "__REACT_DEVTOOLS_GLOBAL_HOOK__" was not declared in anonymous function " 194#"
+  if ("undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__) {
+                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:12637:5: warning: the variable "setImmediate" was not declared in function "handleResolved"
+    setImmediate(function () {
+    ^~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:16903:12: warning: the variable "fetch" was not declared in anonymous function " 433#"
+    fetch: fetch,
+           ^~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:16904:14: warning: the variable "Headers" was not declared in anonymous function " 433#"
+    Headers: Headers,
+             ^~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:16905:14: warning: the variable "Request" was not declared in anonymous function " 433#"
+    Request: Request,
+             ^~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:16906:15: warning: the variable "Response" was not declared in anonymous function " 433#"
+    Response: Response
+              ^~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:17063:24: warning: the variable "FileReader" was not declared in function "readBlobAsArrayBuffer"
+      var reader = new FileReader();
+                       ^~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:17114:36: warning: the variable "Blob" was not declared in anonymous function " 444#"
+        } else if (support.blob && Blob.prototype.isPrototypeOf(body)) {
+                                   ^~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:17116:40: warning: the variable "FormData" was not declared in anonymous function " 444#"
+        } else if (support.formData && FormData.prototype.isPrototypeOf(body)) {
+                                       ^~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:17118:44: warning: the variable "URLSearchParams" was not declared in anonymous function " 444#"
+...e if (support.searchParams && URLSearchParams.prototype.isPrototypeOf(body...
+                                 ^~~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:17237:26: warning: the variable "AbortController" was not declared in anonymous function " 450#"
+          var ctrl = new AbortController();
+                         ^~~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:17371:23: warning: the variable "XMLHttpRequest" was not declared in anonymous function " 454#"
+        var xhr = new XMLHttpRequest();
+                      ^~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:16916:71: warning: the variable "self" was not declared in anonymous function " 436#"
+...undefined' && globalThis || typeof self !== 'undefined' && self ||
+                                      ^~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:26746:27: warning: the variable "performance" was not declared in anonymous function " 711#"
+  if ("object" === typeof performance && "function" === typeof performance.no...
+                          ^~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:26769:26: warning: the variable "navigator" was not declared in anonymous function " 711#"
+  "undefined" !== typeof navigator && undefined !== navigator.scheduling && u...
+                         ^~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:26879:37: warning: the variable "MessageChannel" was not declared in anonymous function " 711#"
+  };else if ("undefined" !== typeof MessageChannel) {
+                                    ^~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:26894:34: warning: the variable "nativeRuntimeScheduler" was not declared in anonymous function " 711#"
+... = "undefined" !== typeof nativeRuntimeScheduler ? nativeRuntimeScheduler....
+                             ^~~~~~~~~~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:35981:34: warning: the variable "requestAnimationFrame" was not declared in function "start 9#"
+...    this._animationFrame = requestAnimationFrame(this.onUpdate.bind(this));
+                              ^~~~~~~~~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:66489:76: warning: the variable "Buffer" was not declared in function "convertValue"
+... 'function' ? new Blob([value]) : Buffer.from(value);
+                                     ^~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:66782:19: warning: the variable "WorkerGlobalScope" was not declared in anonymous function " 1890#"
+    return typeof WorkerGlobalScope !== 'undefined' &&
+                  ^~~~~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:67553:17: warning: the variable "URL" was not declared in anonymous function " 1905#"
+      url = new URL(url, platform.origin);
+                ^~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:67784:47: warning: the variable "btoa" was not declared in function "resolveConfig"
+...rs.set('Authorization', 'Basic ' + btoa((auth.username || '') + ':' + (aut...
+                                      ^~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:68119:16: warning: the variable "ReadableStream" was not declared in function "trackStream"
+    return new ReadableStream({
+               ^~~~~~~~~~~~~~
+..\..\..\Users\SAMUEL\ambulink-build\modules\app\generated\assets\createBundleDebugJsAndAssets\index.android.bundle:75694:20: warning: the variable "WeakRef" was not declared in anonymous function " 2279#"
+  var Ref = typeof WeakRef !== "undefined" ? WeakRef : StrongRef;
+                   ^~~~~~~
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:installDebug'.
+> com.android.builder.testing.api.DeviceException: No online devices found.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 2m 50s

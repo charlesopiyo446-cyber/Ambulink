@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AMBULINK</string>
+    <string name="notification_channel_name">GPS Tracking</string>
+    <string name="notification_channel_description">Tracking your location for ambulance dispatch</string>
+    <string name="foreground_service_notification_title">AMBULINK Active</string>
+    <string name="foreground_service_notification_text">Tracking your location</string>
+</resources>

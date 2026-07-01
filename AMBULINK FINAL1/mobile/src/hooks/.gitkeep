@@ -1,0 +1,9 @@
+# Custom Hooks
+
+React hooks for AMBULINK mobile app.
+
+## Hooks to create:
+- useLocation.ts
+- useFirebase.ts
+- useOfflineQueue.ts
+- usePermissions.ts

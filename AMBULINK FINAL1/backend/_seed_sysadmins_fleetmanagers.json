@@ -1,0 +1,133 @@
+{
+  "password": "Ambulink@2026",
+  "tenants": [
+    {
+      "id": 216,
+      "name": "Mulago National Referral Hospital",
+      "sysadmins": [
+        {
+          "name": "Andrew Ssali",
+          "phone": "+256770010003",
+          "id": 561,
+          "action": "created"
+        },
+        {
+          "name": "Ritah Nabukenya",
+          "phone": "+256770010004",
+          "id": 562,
+          "action": "created"
+        }
+      ],
+      "fleetManagers": [
+        {
+          "name": "Geoffrey Lubega",
+          "phone": "+256770010005",
+          "id": 563,
+          "action": "created"
+        },
+        {
+          "name": "Harriet Nalwoga",
+          "phone": "+256770010006",
+          "id": 564,
+          "action": "created"
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "name": "Mbarara Regional Referral Hospital",
+      "sysadmins": [
+        {
+          "name": "Julius Ainebyona",
+          "phone": "+256770020003",
+          "id": 565,
+          "action": "created"
+        },
+        {
+          "name": "Prudence Kyomuhendo",
+          "phone": "+256770020004",
+          "id": 566,
+          "action": "created"
+        }
+      ],
+      "fleetManagers": [
+        {
+          "name": "Denis Mwesigwa",
+          "phone": "+256770020005",
+          "id": 567,
+          "action": "created"
+        },
+        {
+          "name": "Sylvia Tukamushaba",
+          "phone": "+256770020006",
+          "id": 568,
+          "action": "created"
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "name": "Jinja Regional Referral Hospital",
+      "sysadmins": [
+        {
+          "name": "Isaac Mukisa",
+          "phone": "+256770030003",
+          "id": 569,
+          "action": "created"
+        },
+        {
+          "name": "Agnes Nangobi",
+          "phone": "+256770030004",
+          "id": 570,
+          "action": "created"
+        }
+      ],
+      "fleetManagers": [
+        {
+          "name": "Geoffrey Isabirye",
+          "phone": "+256770030005",
+          "id": 571,
+          "action": "created"
+        },
+        {
+          "name": "Ruth Babirye",
+          "phone": "+256770030006",
+          "id": 572,
+          "action": "created"
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "name": "Fort Portal Regional Referral Hospital",
+      "sysadmins": [
+        {
+          "name": "Benjamin Mugume",
+          "phone": "+256770040003",
+          "id": 573,
+          "action": "created"
+        },
+        {
+          "name": "Lillian Kabahenda",
+          "phone": "+256770040004",
+          "id": 574,
+          "action": "created"
+        }
+      ],
+      "fleetManagers": [
+        {
+          "name": "Wilson Businge",
+          "phone": "+256770040005",
+          "id": 575,
+          "action": "created"
+        },
+        {
+          "name": "Annet Kunihira",
+          "phone": "+256770040006",
+          "id": 576,
+          "action": "created"
+        }
+      ]
+    }
+  ]
+}

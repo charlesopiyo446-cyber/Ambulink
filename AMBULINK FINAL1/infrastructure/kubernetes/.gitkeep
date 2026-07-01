@@ -1,0 +1,8 @@
+# Kubernetes Manifests
+
+Kubernetes deployment configurations for AMBULINK.
+
+## Directories:
+- backend/ (deployment, service, ingress)
+- mysql/ (statefulset, service)
+- redis/ (statefulset, service)
